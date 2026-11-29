@@ -57,6 +57,14 @@ A solução une uma estrutura relacional no Notion — centrada na base Plano de
 
 **Avaliação:** resultado satisfatório. A habilidade demonstrou capacidade de antecipar obstáculos e relacioná-los às etapas e à rotina de execução do projeto, sem presumir orçamento, recursos ou prazos não informados. As prioridades foram tratadas como preliminares, considerando a ausência de dados reais de campo.
 
+### Habilidade 05 — Acompanhar e Revisar Progresso (`05-acompanhar-progresso.md`)
+
+**Teste realizado:** revisão do progresso do projeto SensoVárzea a partir de um cenário fictício de execução, considerando o plano de ação em oito etapas, a rotina semanal de oito horas e a análise preventiva de riscos.
+
+**Resultado:** a IA classificou as atividades em concluídas, em andamento, pendentes e bloqueadas, identificou desvios e gargalos, especialmente a indisponibilidade de sensores físicos, e propôs ajustes na distribuição das quatro sessões semanais. Também estabeleceu prioridades, condições para passagem entre etapas e próximos entregáveis.
+
+**Avaliação:** resultado satisfatório. A habilidade demonstrou capacidade de analisar o estado do projeto, identificar restrições, preservar as dependências técnicas e propor ajustes de rota sem inventar prazos, orçamento ou recursos. A revisão manteve o planejamento original e direcionou a execução para atividades que podem avançar mesmo diante das limitações atuais.
+
 ## 6. Capturas de Tela
 - **Planner no Notion:** [Inserir capturas de tela salvas no repositório referentes às bases e relações.]
 - **Respostas da IA:** [Inserir capturas de tela salvas no repositório referentes aos testes práticos.]
