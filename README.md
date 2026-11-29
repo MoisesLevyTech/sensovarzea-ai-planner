@@ -33,6 +33,14 @@ A solução une uma estrutura relacional no Notion — centrada na base Plano de
 
 **Avaliação:** resultado satisfatório. A habilidade demonstrou capacidade de estruturar uma ideia inicial sem presumir metas quantitativas ainda não definidas e sem confundir monitoramento com previsão efetiva de alagamentos.
 
+**Habilidade 02 — Elaborar Plano de Ação (`02-plano-de-acao.md`)**
+
+**Teste realizado:** elaboração do plano de ação a partir do objetivo estruturado pela Habilidade 01, considerando o desenvolvimento de um sistema IoT de baixo custo para monitoramento ambiental e antecipação de riscos de alagamento em plantações ribeirinhas da Amazônia.
+
+**Resultado:** a IA organizou o projeto em oito etapas, especificando atividades, entregáveis, dependências e critérios de conclusão. Também apresentou indicadores de desempenho, premissas, restrições, riscos de execução e delimitação entre a versão inicial e as evoluções futuras.
+
+**Avaliação:** resultado satisfatório. A habilidade demonstrou capacidade de converter um objetivo em um plano de execução estruturado, respeitando a orientação de não presumir orçamento, prazos ou recursos não informados.
+
 ## 6. Capturas de Tela
 - **Planner no Notion:** [Inserir capturas de tela salvas no repositório referentes às bases e relações.]
 - **Respostas da IA:** [Inserir capturas de tela salvas no repositório referentes aos testes práticos.]
