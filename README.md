@@ -74,8 +74,17 @@ A solução une uma estrutura relacional no Notion — centrada na base Plano de
 **Avaliação:** resultado satisfatório. A resposta respeitou as limitações conhecidas, não inventou orçamento, prazos ou métricas e diferenciou planejamento documental, demonstração funcional e validação em campo. Também preservou a distinção entre monitoramento, identificação de riscos e previsão baseada em dados históricos.
 
 ## 6. Capturas de Tela
-- **Planner no Notion:** [Inserir capturas de tela salvas no repositório referentes às bases e relações.]
-- **Respostas da IA:** [Inserir capturas de tela salvas no repositório referentes aos testes práticos.]
+
+### Estrutura do Planner no Notion
+- ![Estrutura do SensoVárzea — Planner de PD&I no Notion](evidenciasplanner-notion.png)
+
+### Testes Práticos das Habilidades (01 a 06)
+- ![Teste da Habilidade 01 — Definir e Esclarecer Objetivo](evidenciashabilidade-01..png)
+- ![Teste da Habilidade 02 — Elaborar Plano de Ação](evidenciashabilidade-02..png)
+- ![Teste da Habilidade 03 — Adaptar à Rotina](evidenciashabilidade-03..png)
+- ![Teste da Habilidade 04 — Antecipar Obstáculos](evidenciashabilidade-04..png)
+- ![Teste da Habilidade 05 — Revisar Progresso](evidenciashabilidade-05..png)
+- ![Teste da Habilidade 06 — Análise de Viabilidade](evidenciashabilidade-06..png)
 
 ## 7. Link Público do Notion
-- **SensoVárzea – Planner de PD&I:** [Inserir o link público após testar o acesso sem login em janela anônima.]
+- **SensoVárzea – Planner de PD&I:** https://app.notion.com/p/SensoV-rzea-Planner-de-PD-I-4245717702ec8065b5b6edca3b6cc038
