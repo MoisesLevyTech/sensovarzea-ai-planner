@@ -65,6 +65,14 @@ A solução une uma estrutura relacional no Notion — centrada na base Plano de
 
 **Avaliação:** resultado satisfatório. A habilidade demonstrou capacidade de analisar o estado do projeto, identificar restrições, preservar as dependências técnicas e propor ajustes de rota sem inventar prazos, orçamento ou recursos. A revisão manteve o planejamento original e direcionou a execução para atividades que podem avançar mesmo diante das limitações atuais.
 
+### Habilidade 06 — Identificar Recursos e Monitorar Indicadores (`06-recursos-e-monitoramento.md`)
+
+**Teste realizado:** análise do histórico do projeto SensoVárzea, considerando o plano de ação em oito etapas, a rotina semanal de oito horas, os riscos identificados e a revisão de progresso.
+
+**Resultado:** a habilidade organizou os recursos humanos, tecnológicos, materiais e de campo, distinguindo itens disponíveis, em definição e ainda não confirmados. Avaliou a viabilidade das entregas, separou o MVP das evoluções futuras, propôs indicadores de acompanhamento e estabeleceu critérios de decisão para as etapas do projeto.
+
+**Avaliação:** resultado satisfatório. A resposta respeitou as limitações conhecidas, não inventou orçamento, prazos ou métricas e diferenciou planejamento documental, demonstração funcional e validação em campo. Também preservou a distinção entre monitoramento, identificação de riscos e previsão baseada em dados históricos.
+
 ## 6. Capturas de Tela
 - **Planner no Notion:** [Inserir capturas de tela salvas no repositório referentes às bases e relações.]
 - **Respostas da IA:** [Inserir capturas de tela salvas no repositório referentes aos testes práticos.]
