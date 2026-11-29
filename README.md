@@ -41,6 +41,14 @@ A solução une uma estrutura relacional no Notion — centrada na base Plano de
 
 **Avaliação:** resultado satisfatório. A habilidade demonstrou capacidade de converter um objetivo em um plano de execução estruturado, respeitando a orientação de não presumir orçamento, prazos ou recursos não informados.
 
+### Habilidade 03 — Adaptar à Rotina (`03-adaptar-rotina.md`)
+
+**Teste realizado:** adaptação do Plano de Ação do projeto SensoVárzea a uma disponibilidade fictícia de oito horas semanais, distribuídas em três períodos durante a semana e um período aos sábados.
+
+**Resultado:** a IA organizou a rotina em quatro sessões de duas horas, definindo atividades, prioridades e resultados esperados. Também adaptou a distribuição do trabalho às oito etapas do projeto, respeitando as dependências técnicas e incluindo mecanismos de registro, acompanhamento e revisão semanal.
+
+**Avaliação:** resultado satisfatório. A habilidade demonstrou capacidade de converter um plano de ação em uma rotina semanal executável, preservando a sequência das atividades, a disponibilidade de tempo e os critérios de progressão do projeto.
+
 ## 6. Capturas de Tela
 - **Planner no Notion:** [Inserir capturas de tela salvas no repositório referentes às bases e relações.]
 - **Respostas da IA:** [Inserir capturas de tela salvas no repositório referentes aos testes práticos.]
