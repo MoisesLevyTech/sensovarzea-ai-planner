@@ -49,6 +49,14 @@ A solução une uma estrutura relacional no Notion — centrada na base Plano de
 
 **Avaliação:** resultado satisfatório. A habilidade demonstrou capacidade de converter um plano de ação em uma rotina semanal executável, preservando a sequência das atividades, a disponibilidade de tempo e os critérios de progressão do projeto.
 
+### Habilidade 04 — Antecipar Obstáculos (`04-antecipar-obstaculos.md`)
+
+**Teste realizado:** identificação preventiva dos principais obstáculos técnicos, ambientais, operacionais e de execução do projeto SensoVárzea, considerando o plano de ação em oito etapas e a rotina semanal de oito horas.
+
+**Resultado:** a IA estruturou um registro de riscos com identificação, impactos potenciais, medidas preventivas ou de mitigação e gatilhos de atenção. Também apresentou uma matriz qualitativa de priorização, integrou verificações de riscos às quatro sessões semanais e propôs alternativas de continuidade para situações de bloqueio.
+
+**Avaliação:** resultado satisfatório. A habilidade demonstrou capacidade de antecipar obstáculos e relacioná-los às etapas e à rotina de execução do projeto, sem presumir orçamento, recursos ou prazos não informados. As prioridades foram tratadas como preliminares, considerando a ausência de dados reais de campo.
+
 ## 6. Capturas de Tela
 - **Planner no Notion:** [Inserir capturas de tela salvas no repositório referentes às bases e relações.]
 - **Respostas da IA:** [Inserir capturas de tela salvas no repositório referentes aos testes práticos.]
