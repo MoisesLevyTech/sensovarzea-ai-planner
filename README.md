@@ -25,7 +25,13 @@ A solução une uma estrutura relacional no Notion — centrada na base Plano de
 6. **Análise de Viabilidade (`habilidades/06-analise-viabilidade.md`):** apoia a análise de viabilidade e priorização.
 
 ## 5. Testes Práticos e Resultados
-- [Preencher com os testes reais das habilidades e os resultados obtidos após a revisão dos arquivos.]
+- **Habilidade 01 — Definir e Esclarecer Objetivo (`01-definir-objetivo.md`)**
+
+**Teste realizado:** aplicação a uma proposta de sistema de baixo custo para monitoramento ambiental e antecipação de riscos de alagamento em plantações ribeirinhas da Amazônia.
+
+**Resultado:** a IA reformulou o objetivo, identificou critérios de sucesso, delimitou o escopo inicial, apresentou premissas e restrições, identificou informações ainda necessárias e indicou a elaboração do Plano de Ação como próxima etapa.
+
+**Avaliação:** resultado satisfatório. A habilidade demonstrou capacidade de estruturar uma ideia inicial sem presumir metas quantitativas ainda não definidas e sem confundir monitoramento com previsão efetiva de alagamentos.
 
 ## 6. Capturas de Tela
 - **Planner no Notion:** [Inserir capturas de tela salvas no repositório referentes às bases e relações.]
